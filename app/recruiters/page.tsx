@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CONTACTS } from "../data";
 import {
   ctaButtonClassName,
   ctaSecondaryButtonClassName,
@@ -6,12 +7,13 @@ import {
 } from "../profile";
 import { TrackedLink } from "../tracked-link";
 
-const linkedinUrl = "https://www.linkedin.com/in/anton-kravchenko-303bbb3b2/";
-const email = "antkra3@st.amu.edu.pl";
-
 export const metadata: Metadata = {
-  title: "Anton Kravchenko",
-  description: "Connect with Anton Kravchenko on LinkedIn or by email.",
+  title: "For Recruiters & Engineering Teams",
+  description:
+    "Hire Anton Kravchenko — Software Engineer & Computer Science student at Adam Mickiewicz University (Poznań). Open to Remote or Hybrid (Poznań, Wrocław, Warsaw) roles. Email antkra3@st.amu.edu.pl or connect on LinkedIn.",
+  alternates: {
+    canonical: "/recruiters",
+  },
 };
 
 export default function RecruitersPage() {
@@ -20,14 +22,18 @@ export default function RecruitersPage() {
       page="recruiters"
       cta={
         <>
-          <p className="mt-4 text-gray-1100">
-            I&apos;m addicted to making software that people like, so you can:
+          <p className="mt-5 text-sm text-text">
+            Actively open to{" "}
+            <strong className="font-semibold text-ink">
+              full-time or part-time Software Engineer roles
+            </strong>{" "}
+            — {CONTACTS.workModes}.
           </p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-4 flex flex-wrap gap-3">
             <TrackedLink
-              href={linkedinUrl}
+              href={CONTACTS.linkedinUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               page="recruiters"
               event="conversion"
               goal="linkedin"
@@ -36,13 +42,24 @@ export default function RecruitersPage() {
               Write me on LinkedIn
             </TrackedLink>
             <TrackedLink
-              href={`mailto:${email}`}
+              href={CONTACTS.emailHref}
               page="recruiters"
               event="conversion"
               goal="email"
               className={ctaSecondaryButtonClassName}
             >
-              Email me
+              Email ({CONTACTS.email})
+            </TrackedLink>
+            <TrackedLink
+              href={CONTACTS.telegramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              page="recruiters"
+              event="conversion"
+              goal="telegram"
+              className={ctaSecondaryButtonClassName}
+            >
+              Telegram ({CONTACTS.telegramHandle})
             </TrackedLink>
           </div>
         </>

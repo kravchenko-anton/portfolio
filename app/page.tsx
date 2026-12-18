@@ -1,29 +1,51 @@
-import { ctaButtonClassName, Profile } from "./profile";
+import { CONTACTS } from "./data";
+import {
+  ctaButtonClassName,
+  ctaSecondaryButtonClassName,
+  Profile,
+} from "./profile";
 import { TrackedLink } from "./tracked-link";
-
-const telegramUrl = "https://t.me/AntonKravchenko10";
 
 export default function Home() {
   return (
     <Profile
       page="home"
       cta={
-        <>
-          <p className="mt-4 text-gray-1100">
-            I&apos;m obsessed with helping people, so you can:
-          </p>
+        <div className="mt-6 flex flex-wrap gap-3">
           <TrackedLink
-            href={telegramUrl}
+            href={CONTACTS.telegramUrl}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             page="home"
             event="conversion"
             goal="telegram"
-            className={`mt-6 ${ctaButtonClassName}`}
+            className={ctaButtonClassName}
           >
-            Ask me on Telegram
+            Message on Telegram
           </TrackedLink>
-        </>
+          <TrackedLink
+            href={CONTACTS.linkedinUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            page="home"
+            event="conversion"
+            goal="linkedin"
+            className={ctaSecondaryButtonClassName}
+          >
+            Connect on LinkedIn
+          </TrackedLink>
+          <TrackedLink
+            href={CONTACTS.booknextAppStoreUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            page="home"
+            event="conversion"
+            goal="appstore"
+            className={ctaSecondaryButtonClassName}
+          >
+            Booknext on App Store ↗
+          </TrackedLink>
+        </div>
       }
     />
   );

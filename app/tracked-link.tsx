@@ -1,8 +1,8 @@
 "use client";
 
-import posthog from "posthog-js"
-import type { ComponentProps } from "react"
-import { posthogProjectToken } from "../posthog-host"
+import posthog from "posthog-js";
+import type { ComponentProps } from "react";
+import { posthogProjectToken } from "../posthog-host";
 
 type Page = "home" | "recruiters";
 
@@ -13,11 +13,11 @@ type CommonProps = Omit<ComponentProps<"a">, "onClick"> & {
 type TrackedLinkProps =
   | (CommonProps & {
       event: "conversion";
-      goal: "telegram" | "linkedin" | "email";
+      goal: "telegram" | "linkedin" | "email" | "appstore";
     })
   | (CommonProps & {
       event: "interaction";
-      kind: "project" | "profile" | "school";
+      kind: "project" | "profile" | "school" | "proof";
       name: string;
     });
 

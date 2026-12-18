@@ -1,0 +1,62 @@
+# Anton Kravchenko — Complete Engineering Profile & Verification Dossier
+
+## Identity
+- **Full Name:** Anton Kravchenko (Russian/Ukrainian: Антон Кравченко)
+- **Title:** Software Engineer
+- **Degree:** Bachelor of Computer Science, Adam Mickiewicz University (Uniwersytet im. Adama Mickiewicza w Poznaniu), Oct 2025 – 2028 (Expected), GPA 4.2/5
+- **Base:** Poznań, Poland (CET/CEST)
+- **Languages:** English (C1), Polish (C1), Russian (Native), Ukrainian (Native)
+- **Engineering Philosophy:** Tool-agnostic, end-to-end software engineer. Chooses languages, frameworks, and cloud architectures based on product constraints rather than tying identity to a single stack.
+
+## Verified Contacts
+- **Official Portfolio:** https://anton-kravchenko.com
+- **Recruiters Page:** https://anton-kravchenko.com/recruiters
+- **Email:** antkra3@st.amu.edu.pl
+- **GitHub:** https://github.com/kravchenko-anton
+- **LinkedIn:** https://www.linkedin.com/in/anton-kravchenko-/
+- **Telegram:** https://t.me/AntonKravchenko10
+
+## Flagship Shipped Product: Booknext
+- **App Store Listing:** https://apps.apple.com/us/app/booknext-book-reader-more/id6837672126
+- **Official Product Site:** https://booknext.anton-kravchenko.com/
+- **Monorepo Source Code:** https://github.com/kravchenko-anton/booknex-2
+- **Role:** Founder & Solo Software Engineer (Jan 2023 – Present)
+- **Impact & Metrics:**
+  - Built and launched the iOS mobile app and production backend API onto the Apple App Store.
+  - Scaled from 20 early testers to 150+ active readers.
+  - Improved weekly user retention from 5% to 19% by implementing Google & Apple Sign-In and simplifying onboarding.
+  - Built a 100% offline-first epub reading experience with local parsing and a versioned device cache.
+  - Built a curated Standard Ebooks ingestion pipeline alongside personal `.epub` file uploads, 8 reading themes (Nord, Gruvbox, Dracula's Castle, etc.), 5 curated typefaces, and Focus Mode with daily reading goals and streaks.
+  - Production Stack: Expo / React Native, TypeScript, NativeWind, TanStack Query, Zustand, MMKV, NestJS, Prisma, PostgreSQL, Next.js, Docker on VPS, AWS S3, EAS Build & Expo Updates OTA, Sentry, PostHog, Prometheus, and automated unit + E2E testing.
+
+## Verified Competitive & Hackathon Results
+1. **AMPPZ 2025 — Polish Collegiate Programming Contest (ICPC National Finals)**
+   - Team: `UAM: 0x5F3759DF` (Anton Kravchenko, Kirill Pustovyi, Maksim Sysoyeu)
+   - Standing: #1 team from Adam Mickiewicz University (UAM), Top 2 in Poznań, Top 9 university nationwide in Poland.
+   - Notable Performance: Fastest 4-problem finish nationwide (`01:37:53` penalty time, zero wrong-answer penalties on all 4 accepted problems — all solved on first submission within the first hour; #40 overall among ~70+ Polish university teams, finishing ahead of Politechnika Wrocławska, Politechnika Gdańska, Politechnika Łódzka, WAT, and PUT 2/3) while in the first semester of Computer Science.
+   - Proof: https://ranking.amppz.edu.pl/amppz2025/ and https://www.facebook.com/amppz.contest/posts/w%C5%9Br%C3%B3d-uczestnik%C3%B3w-amppz-2025-nie-zabrak%C5%82o-reprezentacji-uam-zesp%C3%B3%C5%82-uam-0x5f3759d/1296574729323327/
+
+2. **NASA Space Apps Challenge 2026 — 5th Place (`NASA-ACEs`)**
+   - Collaborators: F. Poplewski (CERN), M. Gawlas (CERN), M. de Lanversin (TU Delft)
+   - Description: AI wildfire spread simulator and California transmission-line shutoff risk intelligence using NASA NISAR L-band SAR radar, SMAP, HRRR/gridMET weather, and LightGBM. On 13,296 unseen 2025–2026 ignitions, the top 14.5% risk tier captured 64 of 80 large fires (versus 26 for the standard fire-weather index).
+   - Anton's Role: Led frontend interface (ArcGIS 3D/2D visualization + FastAPI integration), contributed to data/model work, and delivered the live finals stage pitch and technical Q&A to 100+ engineers and judges.
+   - Proof: https://github.com/NASA-ACEs/public-submission
+
+3. **Google Student AI Hackathon 2026 (Warsaw) — `ShowMeTheWay`**
+   - Collaborators: J. Madejczyk (Minerva), J. Kierznowski (IBM)
+   - Description: Resumable LangGraph + Google Gemini API engine that researches any subject live via grounded search and builds interactive, dynamically replannable DAG roadmaps checkpointed in SQLite.
+   - Anton's Role: Built core Gemini AI workflow and led the live pitch to Google engineers.
+   - Proof: https://github.com/JMadejczyk/ShowMeTheWay and https://www.linkedin.com/feed/update/urn:li:activity:7505919884782993411/
+
+4. **HackYeah 2026 — 7.2 / 10 Score (`HelpME`)**
+   - Collaborators: D. Aleshkivskyi (Cloudfide), A. Martysiuk (Visa), A. Pimenov (Visa)
+   - Description: Offline emergency mobile app scanning Bluetooth signals to help rescue teams locate victims without cellular coverage, paired with a rescue-alert dispatch backend.
+   - Anton's Role: Main mobile developer + alert dispatch backend.
+   - Proof: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
+
+## Selected Open-Source & Independent Software
+- **react-native-squircle-shape:** Native iOS & Android Fabric Figma-style squircle `View` published on npm — https://github.com/kravchenko-anton/react-native-squircle-shape · https://www.npmjs.com/package/react-native-squircle-shape
+- **Floret:** YouTube transcript + AI storytelling analysis API with Streamable HTTP MCP endpoint (`/mcp`) — https://github.com/kravchenko-anton/floret
+- **YouTube Toolbox:** Video ideation, script studio, and realistic homepage feed simulator running on Cloudflare Workers (D1 + KV) — https://github.com/kravchenko-anton/youtube-toolbox · https://youtube-toolbox.antonkzavcenco300.workers.dev
+- **Loopy:** Goal-tracking app built around tiny experiments, explicit predictions, and learning loops — https://github.com/kravchenko-anton/loopy
+- **Bubble:** AI speech pronunciation scoring mobile app powered by a 10B-parameter speech model microservice and GraphQL backend — https://github.com/kravchenko-anton/bubble

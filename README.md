@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anton Kravchenko — Personal Portfolio (`anton-kravchenko.com`)
 
-## Getting Started
+Official personal website, interactive product showcase, verified achievements hub, and SEO/LLM profile for **Anton Kravchenko** — Software Engineer & Computer Science student at [Adam Mickiewicz University](https://amu.edu.pl/en) in Poznań, Poland.
 
-First, run the development server:
+- **Live Website:** [https://anton-kravchenko.com](https://anton-kravchenko.com)
+- **Recruiters Page:** [https://anton-kravchenko.com/recruiters](https://anton-kravchenko.com/recruiters)
+- **LLM Profile:** [https://anton-kravchenko.com/llms.txt](https://anton-kravchenko.com/llms.txt)
+- **Flagship Product (Booknext):** [Apple App Store](https://apps.apple.com/us/app/booknext-book-reader-more/id6837672126) · [booknext.anton-kravchenko.com](https://booknext.anton-kravchenko.com/) · [GitHub (`booknex-2`)](https://github.com/kravchenko-anton/booknex-2)
+
+## Highlights
+
+- **Interactive Booknext Showcase:** Clickable Apple App Store screenshot viewer, verified retention/reader metrics, and monorepo architecture overview.
+- **Proof-Based Track Record:** Direct public verification links for AMPPZ 2025 (#1 UAM / Top 2 Poznań), NASA Space Apps Challenge 2026 (5th Place, NASA-ACEs), Google Student AI Hackathon Warsaw (ShowMeTheWay), and HackYeah 2026 (HelpME).
+- **SEO & LLM Ready:** Structured JSON-LD (`Person`, `WebSite`, `ProfilePage`, `SoftwareApplication`), OpenGraph/Twitter share cards, `robots.ts`, `sitemap.ts`, `llms.txt`, and `llms-full.txt`.
+
+## Development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Build & Lint
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm build
+pnpm lint
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Contact
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Email:** [antkra3@st.amu.edu.pl](mailto:antkra3@st.amu.edu.pl)
+- **LinkedIn:** [linkedin.com/in/anton-kravchenko-](https://www.linkedin.com/in/anton-kravchenko-/)
+- **GitHub:** [github.com/kravchenko-anton](https://github.com/kravchenko-anton)
+- **Telegram:** [@AntonKravchenko10](https://t.me/AntonKravchenko10)

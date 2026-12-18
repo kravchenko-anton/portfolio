@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Anton Kravchenko",
   },
   description:
-    "Anton Kravchenko (Антон Кравченко) is a Software Engineer and Computer Science student at Adam Mickiewicz University in Poznań, Poland. Creator of Booknext on the Apple App Store, AMPPZ 2025 #1 UAM / Top 2 Poznań finalist, and NASA Space Apps 5th Place winner.",
+    "Anton Kravchenko (Антон Кравченко) is a Software Engineer and Computer Science student at Adam Mickiewicz University in Poznań, Poland. Creator of Booknext on the Apple App Store, AMPPZ 2025 #1 UAM / Top 2 Poznań, and NASA Space Apps 5th Place.",
   keywords: [
     "Anton Kravchenko",
     "Антон Кравченко",
@@ -115,9 +115,9 @@ const structuredData = {
         "Cloud & Distributed Infrastructure",
       ],
       award: [
-        "AMPPZ 2025 Polish Collegiate Programming Contest — #1 team at Adam Mickiewicz University (UAM), Top 2 in Poznań, Top 9 university in Poland (fastest 4-problem solve, 01:37:53)",
+        "AMPPZ 2025 Polish Collegiate Programming Contest — #1 team at Adam Mickiewicz University (UAM), Top 2 in Poznań, 40th in Poland (4 problems solved, 01:37:53)",
         "NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs wildfire spread simulator with CERN & TU Delft teammates)",
-        "Google Student AI Hackathon 2026 (Warsaw) — Finals Live Pitch (ShowMeTheWay)",
+        "Google Student AI Hackathon 2026 (Warsaw) — ShowMeTheWay",
         "HackYeah 2026 — 7.2/10 Jury Score (HelpME offline Bluetooth rescue app)",
       ],
       sameAs: [

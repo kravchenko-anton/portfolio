@@ -1,43 +1,34 @@
 # Anton Kravchenko
 
-> Anton Kravchenko (Антон Кравченко) is a Software Engineer and Computer Science undergraduate at Adam Mickiewicz University in Poznań, Poland (GPA 4.2/5). He designs, engineers, and ships full-stack and mobile software end to end, adapting to the best technologies for each problem.
+> Anton Kravchenko (Антон Кравченко) is a Software Engineer and Computer Science undergraduate at Adam Mickiewicz University in Poznań, Poland (GPA 4.2/5).
 
-## Official Links & Direct Contact
+## Official Links & Contact
 - Personal Website: https://anton-kravchenko.com
 - Recruiters Page: https://anton-kravchenko.com/recruiters
-- Full LLM Profile: https://anton-kravchenko.com/llms-full.txt
+- Full Profile: https://anton-kravchenko.com/llms-full.txt
 - Email: antkra3@st.amu.edu.pl
 - GitHub: https://github.com/kravchenko-anton
 - LinkedIn: https://www.linkedin.com/in/anton-kravchenko-/
 - Telegram: https://t.me/AntonKravchenko10
 
-## Flagship Product: Booknext (Live on the Apple App Store)
+## Flagship Product: Booknext (Apple App Store)
 - Apple App Store: https://apps.apple.com/us/app/booknext-book-reader-more/id6837672126
 - Official Website: https://booknext.anton-kravchenko.com/
 - Source Code (Full-Stack Monorepo): https://github.com/kravchenko-anton/booknex-2
-- Proof & Metrics: Built solo across mobile, backend, and web; published on the Apple App Store; scaled from 20 early testers to 150+ active readers; improved weekly retention from 5% to 19% via Google & Apple Sign-In; 100% offline-first epub reading with versioned device cache, Standard Ebooks catalog, personal .epub upload, 8 themes, 5 fonts, and Focus Mode with daily streaks.
-- Booknext Architecture: Expo / React Native mobile app, NestJS + Prisma + PostgreSQL REST API, Next.js web landing page, Docker on VPS, AWS S3 storage, EAS Build & Expo Updates OTA, Sentry, PostHog, and Prometheus.
+- Summary: Solo-built offline-first mobile epub reading platform live on the Apple App Store (150+ active readers, weekly retention lifted from 5% to 19%). Includes Standard Ebooks classics, personal .epub upload, 8 themes, 5 fonts, and Focus Mode streaks. Stack: Expo / React Native, NestJS + Prisma + PostgreSQL, Next.js, Docker on VPS, AWS S3, EAS Build & OTA updates.
 
-## Verified Achievements & Proof
-- **AMPPZ 2025 (Polish Collegiate Programming Contest — ICPC National Finals):** #1 team from Adam Mickiewicz University (UAM), Top 2 in Poznań, Top 9 Polish university nationwide (`UAM: 0x5F3759DF`). Fastest 4-problem finish in Poland (`01:37:53`, zero wrong-answer penalties on all 4 accepted solutions, #40 overall out of 70+ Polish university teams), achieved during his first semester of BSc Computer Science.
+## Verified Achievements & Projects
+- **AMPPZ 2025 (Polish Collegiate Programming Contest):** #1 team from Adam Mickiewicz University (UAM), Top 2 in Poznań, 40th in Poland (`UAM: 0x5F3759DF`, 4 problems solved in `01:37:53` with zero wrong-answer penalties on accepted solutions).
   - Official Ranking: https://ranking.amppz.edu.pl/amppz2025/
-  - Official AMPPZ Feature: https://www.facebook.com/amppz.contest/posts/w%C5%9Br%C3%B3d-uczestnik%C3%B3w-amppz-2025-nie-zabrak%C5%82o-reprezentacji-uam-zesp%C3%B3%C5%82-uam-0x5f3759d/1296574729323327/
-- **NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs):** Built with teammates from CERN and TU Delft. AI wildfire growth simulator & California transmission-line risk mapper using NASA NISAR L-band radar & LightGBM (top 14.5% risk tier captured 64 of 80 large fires vs 26 for the standard fire-weather index across 13,296 unseen ignitions). Led frontend architecture and delivered the live finals pitch to 100+ engineers and judges.
+  - Official AMPPZ Post: https://www.facebook.com/amppz.contest/posts/w%C5%9Br%C3%B3d-uczestnik%C3%B3w-amppz-2025-nie-zabrak%C5%82o-reprezentacji-uam-zesp%C3%B3%C5%82-uam-0x5f3759d/1296574729323327/
+- **NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs):** Built with teammates from CERN and TU Delft. AI wildfire spread & grid shutoff simulator using NASA NISAR L-band radar & LightGBM (64/80 large fires captured in top 14.5% risk tier across 13,296 unseen ignitions). Led frontend and delivered live finals pitch to 100+ judges.
   - GitHub: https://github.com/NASA-ACEs/public-submission
-- **Google Student AI Hackathon 2026 (Warsaw) — ShowMeTheWay:** Built with teammates from Minerva and IBM. Resumable LangGraph + Google Gemini API roadmap engine with grounded web search and dynamic graph replanning. Built core AI workflow and pitched live to Google engineers.
+- **Google Student AI Hackathon 2026 (Warsaw) — ShowMeTheWay:** Built with teammates from Minerva and IBM. Resumable LangGraph + Google Gemini API roadmap engine pitched live to Google engineers.
   - GitHub: https://github.com/JMadejczyk/ShowMeTheWay
   - LinkedIn Proof: https://www.linkedin.com/feed/update/urn:li:activity:7505919884782993411/
-- **HackYeah 2026 — 7.2/10 Score (HelpME):** Built with engineers from Visa and Cloudfide. Offline Bluetooth emergency rescue mobile app and alert dispatch backend for situations without mobile network coverage.
+- **HackYeah 2026 — 7.2/10 (HelpME):** Built with engineers from Visa and Cloudfide. Offline Bluetooth emergency rescue locator and backend alert service.
   - LinkedIn Proof: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
 
-## Notable Open-Source & Independent Projects
-- **react-native-squircle-shape** — Native Figma-style continuous-corner squircle View for React Native Fabric (iOS & Android native, zero SVG): https://github.com/kravchenko-anton/react-native-squircle-shape · https://www.npmjs.com/package/react-native-squircle-shape
-- **Floret** — YouTube transcript & AI script analysis API + Remote Streamable HTTP MCP server: https://github.com/kravchenko-anton/floret
-- **YouTube Toolbox** — Creator studio & live feed simulator on Cloudflare Workers (D1 + KV): https://github.com/kravchenko-anton/youtube-toolbox · https://youtube-toolbox.antonkzavcenco300.workers.dev
-- **Loopy** — Goal tracking through tiny experiments and predictions: https://github.com/kravchenko-anton/loopy
-- **Bubble** — AI pronunciation scoring mobile app wrapping a 10B-parameter speech model microservice: https://github.com/kravchenko-anton/bubble
-
-## Location, Availability & Languages
-- Location: Poznań, Poland (Central European Time)
-- Availability: Open to full-time or part-time Software Engineer roles (100% Remote or Hybrid in Poznań / Wrocław / Warsaw) and focused engineering consulting
+## Location & Languages
+- Location: Poznań, Poland (Remote or Hybrid in Poznań / Wrocław / Warsaw)
 - Languages: English (C1), Polish (C1), Russian & Ukrainian (Native)

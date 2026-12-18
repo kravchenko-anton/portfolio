@@ -10,7 +10,7 @@ Official personal website, interactive product showcase, verified achievements h
 ## Highlights
 
 - **Interactive Booknext Showcase:** Clickable Apple App Store screenshot viewer, verified retention/reader metrics, and monorepo architecture overview.
-- **Proof-Based Track Record:** Direct public verification links for AMPPZ 2025 (#1 UAM / Top 2 Poznań), NASA Space Apps Challenge 2026 (5th Place, NASA-ACEs), Google Student AI Hackathon Warsaw (ShowMeTheWay), and HackYeah 2026 (HelpME).
+- **Highlights:** Booknext (Apple App Store), NASA Space Apps 2026 (5th Place, NASA-ACEs), AMPPZ 2025 (#1 UAM / Top 2 Poznań), and HackYeah 2026 (HelpME).
 - **SEO & LLM Ready:** Structured JSON-LD (`Person`, `WebSite`, `ProfilePage`, `SoftwareApplication`), OpenGraph/Twitter share cards, `robots.ts`, `sitemap.ts`, `llms.txt`, and `llms-full.txt`.
 
 ## Development

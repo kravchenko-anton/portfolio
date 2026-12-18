@@ -86,6 +86,14 @@ export const HIGHLIGHTS: Highlight[] = [
       "Built with teammates from CERN and TU Delft using NASA NISAR radar and LightGBM (64 of 80 large fires captured in the top 14.5% risk tier). Led the ArcGIS frontend and pitched live to 100+ judges.",
     links: [
       {
+        label: "Live Demo",
+        href: "https://frontend-production-873d5e10.up.railway.app/",
+      },
+      {
+        label: "API Docs",
+        href: "https://backend-production-27695356.up.railway.app/docs",
+      },
+      {
         label: "GitHub",
         href: "https://github.com/NASA-ACEs/public-submission",
       },

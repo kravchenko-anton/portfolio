@@ -22,12 +22,11 @@
   - Official Ranking: https://ranking.amppz.edu.pl/amppz2025/
   - Official AMPPZ Post: https://www.facebook.com/amppz.contest/posts/w%C5%9Br%C3%B3d-uczestnik%C3%B3w-amppz-2025-nie-zabrak%C5%82o-reprezentacji-uam-zesp%C3%B3%C5%82-uam-0x5f3759d/1296574729323327/
 - **NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs):** Built with teammates from CERN and TU Delft. AI wildfire spread & grid shutoff simulator using NASA NISAR L-band radar & LightGBM (64/80 large fires captured in top 14.5% risk tier across 13,296 unseen ignitions). Led frontend and delivered live finals pitch to 100+ judges.
+  - Live Demo: https://frontend-production-873d5e10.up.railway.app/
+  - Backend API Docs: https://backend-production-27695356.up.railway.app/docs
   - GitHub: https://github.com/NASA-ACEs/public-submission
-- **Google Student AI Hackathon 2026 (Warsaw) — ShowMeTheWay:** Built with teammates from Minerva and IBM. Resumable LangGraph + Google Gemini API roadmap engine pitched live to Google engineers.
-  - GitHub: https://github.com/JMadejczyk/ShowMeTheWay
-  - LinkedIn Proof: https://www.linkedin.com/feed/update/urn:li:activity:7505919884782993411/
 - **HackYeah 2026 — 7.2/10 (HelpME):** Built with engineers from Visa and Cloudfide. Offline Bluetooth emergency rescue locator and backend alert service.
-  - LinkedIn Proof: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
+  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
 
 ## Location & Languages
 - Location: Poznań, Poland (Remote or Hybrid in Poznań / Wrocław / Warsaw)

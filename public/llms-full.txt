@@ -35,14 +35,11 @@
 2. **NASA Space Apps Challenge 2026 — 5th Place (`NASA-ACEs`)**
    - Collaborators: F. Poplewski (CERN), M. Gawlas (CERN), M. de Lanversin (TU Delft)
    - Summary: AI wildfire spread simulator and California transmission-line risk mapper using NASA NISAR L-band radar and LightGBM (64 of 80 large fires captured in the top 14.5% risk tier across 13,296 unseen ignitions vs. 26 for the standard fire-weather index). Led frontend architecture and pitched live to 100+ judges.
-   - Proof: https://github.com/NASA-ACEs/public-submission
+   - Live Demo: https://frontend-production-873d5e10.up.railway.app/
+   - Backend API Docs: https://backend-production-27695356.up.railway.app/docs
+   - GitHub: https://github.com/NASA-ACEs/public-submission
 
-3. **Google Student AI Hackathon 2026 (Warsaw) — `ShowMeTheWay`**
-   - Collaborators: J. Madejczyk (Minerva), J. Kierznowski (IBM)
-   - Summary: Resumable LangGraph + Google Gemini API roadmap engine with live grounded web search and dynamic DAG replanning. Built core AI workflow and pitched live to Google engineers.
-   - Proof: https://github.com/JMadejczyk/ShowMeTheWay and https://www.linkedin.com/feed/update/urn:li:activity:7505919884782993411/
-
-4. **HackYeah 2026 — 7.2 / 10 (`HelpME`)**
+3. **HackYeah 2026 — 7.2 / 10 (`HelpME`)**
    - Collaborators: D. Aleshkivskyi (Cloudfide), A. Martysiuk (Visa), A. Pimenov (Visa)
    - Summary: Offline emergency mobile app scanning Bluetooth signals to help rescue teams locate people without cellular coverage, paired with a rescue-alert backend.
-   - Proof: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
+   - LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/

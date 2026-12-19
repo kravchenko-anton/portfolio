@@ -1,4 +1,5 @@
 import { CONTACTS } from "./data";
+import { EmailButton } from "./interactive-showcase";
 import {
   ctaButtonClassName,
   ctaSecondaryButtonClassName,
@@ -11,7 +12,7 @@ export default function Home() {
     <Profile
       page="home"
       cta={
-        <div className="mt-6 flex flex-wrap gap-3">
+        <div className="mt-5 flex flex-wrap items-center gap-2">
           <TrackedLink
             href={CONTACTS.telegramUrl}
             target="_blank"
@@ -21,8 +22,9 @@ export default function Home() {
             goal="telegram"
             className={ctaButtonClassName}
           >
-            Message on Telegram
+            Telegram
           </TrackedLink>
+
           <TrackedLink
             href={CONTACTS.linkedinUrl}
             target="_blank"
@@ -32,19 +34,23 @@ export default function Home() {
             goal="linkedin"
             className={ctaSecondaryButtonClassName}
           >
-            Connect on LinkedIn
+            LinkedIn
           </TrackedLink>
+
           <TrackedLink
-            href={CONTACTS.booknextAppStoreUrl}
+            href={CONTACTS.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
             page="home"
-            event="conversion"
-            goal="appstore"
+            event="interaction"
+            kind="profile"
+            name="github-hero"
             className={ctaSecondaryButtonClassName}
           >
-            Booknext on App Store ↗
+            GitHub
           </TrackedLink>
+
+          <EmailButton page="home" showAddress />
         </div>
       }
     />

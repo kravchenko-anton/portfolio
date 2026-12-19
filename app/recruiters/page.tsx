@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CONTACTS } from "../data";
+import { EmailButton } from "../interactive-showcase";
 import {
   ctaButtonClassName,
   ctaSecondaryButtonClassName,
@@ -22,14 +23,14 @@ export default function RecruitersPage() {
       page="recruiters"
       cta={
         <>
-          <p className="mt-5 text-sm text-text">
-            Actively open to{" "}
-            <strong className="font-semibold text-ink">
-              full-time or part-time Software Engineer roles
-            </strong>{" "}
+          <p className="mt-3 text-sm font-medium text-muted">
+            Open to{" "}
+            <span className="text-ink">
+              full-time &amp; part-time Software Engineer roles
+            </span>{" "}
             — {CONTACTS.workModes}.
           </p>
-          <div className="mt-4 flex flex-wrap gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-2">
             <TrackedLink
               href={CONTACTS.linkedinUrl}
               target="_blank"
@@ -39,17 +40,11 @@ export default function RecruitersPage() {
               goal="linkedin"
               className={ctaButtonClassName}
             >
-              Write me on LinkedIn
+              LinkedIn
             </TrackedLink>
-            <TrackedLink
-              href={CONTACTS.emailHref}
-              page="recruiters"
-              event="conversion"
-              goal="email"
-              className={ctaSecondaryButtonClassName}
-            >
-              Email ({CONTACTS.email})
-            </TrackedLink>
+
+            <EmailButton page="recruiters" showAddress />
+
             <TrackedLink
               href={CONTACTS.telegramUrl}
               target="_blank"
@@ -59,7 +54,20 @@ export default function RecruitersPage() {
               goal="telegram"
               className={ctaSecondaryButtonClassName}
             >
-              Telegram ({CONTACTS.telegramHandle})
+              Telegram
+            </TrackedLink>
+
+            <TrackedLink
+              href={CONTACTS.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              page="recruiters"
+              event="interaction"
+              kind="profile"
+              name="github-hero"
+              className={ctaSecondaryButtonClassName}
+            >
+              GitHub
             </TrackedLink>
           </div>
         </>

@@ -3,7 +3,7 @@
 ## Identity
 - **Full Name:** Anton Kravchenko (Антон Кравченко)
 - **Title:** Software Engineer
-- **Education:** Bachelor of Computer Science, Adam Mickiewicz University (Poznań, Poland), Oct 2025 – 2028 (Expected), GPA 4.2/5
+- **Education:** Bachelor of Computer Science, Adam Mickiewicz University (Poznań, Poland), Oct 2025 – 2028 (Expected)
 - **Languages:** English (C1), Polish (C1), Russian & Ukrainian (Native)
 - **Engineering Style:** Stack-agnostic, end-to-end product builder — picks the right tools for each problem across mobile, backend, web, and applied AI.
 

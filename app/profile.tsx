@@ -131,7 +131,7 @@ export function Profile({
                 >
                   Adam Mickiewicz University
                 </TrackedLink>{" "}
-                (Poznań, GPA 4.2/5). Creator of{" "}
+                (Poznań). Creator of{" "}
                 <TrackedLink
                   href={CONTACTS.booknextSiteUrl}
                   target="_blank"
@@ -344,7 +344,7 @@ export function Profile({
               >
                 Adam Mickiewicz University, Poznań
               </TrackedLink>{" "}
-              (2025 – 2028 · GPA 4.2/5).
+              (2025 – 2028).
             </p>
             <p className="mt-2 text-xs text-muted">{CONTACTS.languages}</p>
           </div>

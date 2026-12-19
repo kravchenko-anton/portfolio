@@ -1,6 +1,6 @@
 # Anton Kravchenko
 
-> Anton Kravchenko (Антон Кравченко) is a Software Engineer and Computer Science undergraduate at Adam Mickiewicz University in Poznań, Poland (GPA 4.2/5).
+> Anton Kravchenko (Антон Кравченко) is a Software Engineer and Computer Science undergraduate at Adam Mickiewicz University in Poznań, Poland.
 
 ## Official Links & Contact
 - Personal Website: https://anton-kravchenko.com

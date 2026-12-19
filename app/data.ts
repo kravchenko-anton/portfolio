@@ -7,8 +7,8 @@ export const CONTACTS = {
   education: "Computer Science · Adam Mickiewicz University, Poznań",
   universityUrl: "https://amu.edu.pl/en",
   location: "Poznań, Poland",
-  workModes: "Available in Poznań · Hybrid (Poznań, Warsaw, Wrocław) · Remote",
-  languages: "English (C1) · Polish (C1) · Russian / Ukrainian (Native)",
+  workModes: "Hybrid (Poznań, Warsaw, Wrocław) · Remote",
+  languages: "English C1 · Polish C1 · Russian & Ukrainian",
   email: "antkra3@st.amu.edu.pl",
   emailHref: "mailto:antkra3@st.amu.edu.pl",
   linkedinUrl: "https://www.linkedin.com/in/anton-kravchenko-/",
@@ -59,10 +59,9 @@ export const BOOKNEXT_SCREENS: BooknextScreen[] = [
 ];
 
 export const BOOKNEXT_METRICS = [
-  { value: "App Store", label: "iOS release" },
   { value: "150+", label: "Active readers" },
   { value: "5% → 19%", label: "Weekly retention" },
-  { value: "100%", label: "Offline epub" },
+  { value: "100%", label: "Offline .epub" },
 ] as const;
 
 export interface Highlight {
@@ -72,8 +71,9 @@ export interface Highlight {
   headline: string;
   summary: string;
   links: { label: string; href: string }[];
-  image?: string;
-  imageAlt?: string;
+  image: string;
+  imageAlt: string;
+  imageClassName?: string;
 }
 
 export const HIGHLIGHTS: Highlight[] = [
@@ -83,7 +83,7 @@ export const HIGHLIGHTS: Highlight[] = [
     badge: "5th Place · CERN & TU Delft",
     headline: "NASA-ACEs: Wildfire & power-line risk simulator",
     summary:
-      "Built with teammates from CERN and TU Delft using NASA NISAR radar and LightGBM (64 of 80 large fires captured in the top 14.5% risk tier). Led the ArcGIS frontend and pitched live to 100+ judges.",
+      "AI wildfire simulator using NASA NISAR radar and LightGBM (64/80 large fires caught in top 14.5% risk tier). Led the ArcGIS frontend and pitched live to 100+ judges.",
     links: [
       {
         label: "Live Demo",
@@ -101,18 +101,23 @@ export const HIGHLIGHTS: Highlight[] = [
     image: "/projects/nasa-wildfire.jpg",
     imageAlt:
       "NASA-ACEs 3D wildfire growth simulation over California transmission lines",
+    imageClassName: "object-cover object-center",
   },
   {
     id: "amppz-2025",
-    event: "AMPPZ 2025 · Polish Collegiate Programming Contest",
+    event: "AMPPZ 2025",
     badge: "#1 UAM · Top 2 Poznań",
-    headline: "40th in Poland with team UAM: 0x5F3759DF",
+    headline: "40th in Poland — team UAM: 0x5F3759DF",
     summary:
-      "Represented Adam Mickiewicz University — #1 UAM team and Top 2 in Poznań, solving 4 problems in 01:37:53 with zero penalties on accepted solutions.",
+      "Polish Collegiate Programming Contest: 4 problems solved in 01:37:53 with zero penalties on accepted solutions.",
     links: [
       { label: "Ranking", href: CONTACTS.amppzRankingUrl },
       { label: "AMPPZ Post", href: CONTACTS.amppzPostUrl },
     ],
+    image: "/projects/amppz-2025.jpg",
+    imageAlt:
+      "Anton Kravchenko and team UAM: 0x5F3759DF at AMPPZ 2025 Polish Collegiate Programming Contest",
+    imageClassName: "object-cover object-top",
   },
   {
     id: "hackyeah-2026",
@@ -120,12 +125,16 @@ export const HIGHLIGHTS: Highlight[] = [
     badge: "7.2 / 10 · Visa & Cloudfide",
     headline: "HelpME: Offline Bluetooth rescue locator",
     summary:
-      "Built with engineers from Visa and Cloudfide to help rescue teams locate people without cellular coverage via Bluetooth scanning and an alert backend.",
+      "Built with engineers from Visa and Cloudfide to locate people without cellular signal via Bluetooth scanning and an alert backend.",
     links: [
       {
-        label: "LinkedIn",
+        label: "LinkedIn Post",
         href: "https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/",
       },
     ],
+    image: "/projects/helpme-radar.jpg",
+    imageAlt:
+      "HelpME offline Bluetooth emergency rescue locator triangulation signal radar",
+    imageClassName: "object-cover object-center",
   },
 ];

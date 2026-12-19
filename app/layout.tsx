@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import { Space_Grotesk } from "next/font/google";
 import { CONTACTS, SITE_URL } from "./data";
 import "./globals.css";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin", "latin-ext"],
   weight: ["400", "500", "600", "700"],
 });
@@ -12,7 +12,8 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Anton Kravchenko — Software Engineer | Creator of Booknext",
+    default:
+      "Anton Kravchenko — Software Engineer (Poznań) | Creator of Booknext",
     template: "%s | Anton Kravchenko",
   },
   description:
@@ -20,6 +21,8 @@ export const metadata: Metadata = {
   keywords: [
     "Anton Kravchenko",
     "Антон Кравченко",
+    "Software Engineer Poznań",
+    "Full-Stack Software Engineer Poznań",
     "Anton Kravchenko Software Engineer",
     "Антон Кравченко инженер",
     "Anton Kravchenko Poznań",
@@ -172,7 +175,10 @@ const structuredData = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${poppins.variable} h-full antialiased`}>
+    <html
+      lang="en"
+      className={`${spaceGrotesk.variable} h-full antialiased`}
+    >
       <body className="min-h-full font-sans">
         <script
           type="application/ld+json"
